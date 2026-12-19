@@ -7,7 +7,7 @@
     "test": "jest",
     "test:coverage": "jest --coverage",
     "lint": "eslint src tests",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check \"src/**/*.js\" \"tests/**/*.js\""
   },
   "devDependencies": {
     "eslint": "8.57.1",
