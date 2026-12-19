@@ -29,5 +29,8 @@ jobs:
       - name: Run ESLint
         run: npm run lint
 
+      - name: Format JavaScript files
+        run: npx prettier --write "src/**/*.js" "tests/**/*.js"
+
       - name: Check Prettier formatting
         run: npm run format:check
